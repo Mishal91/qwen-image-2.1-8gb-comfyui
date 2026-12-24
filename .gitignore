@@ -1,0 +1,11 @@
+﻿# Never upload local model weights to GitHub
+*.gguf
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# OS noise
+Thumbs.db
+.DS_Store
